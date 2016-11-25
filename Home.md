@@ -21,7 +21,6 @@
 * [Configurar Android Sdk Manager] (http://spring.io/guides/gs/android/)
     * Abrir el Android Sdk Manager al ingresar el comando `android` en la consola.
     * Seleccionar las opciones tools, extras y los último apis dentro del Android SDK Manager y dar clic en Install packages.
-* Ubicarse dentro del directorio del proyecto y agregar la plataforma de android con el comando `grunt platform:add:android`
 * Configurar el environment: cambiar `ngconstant:development` a `ngconstant:staging` en la tarea init del archivo Gruntfile.js
 * Ejecutar `npm install`
 * Ejecutar `grunt build:android`
